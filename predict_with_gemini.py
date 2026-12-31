@@ -263,7 +263,7 @@ def remove_adjacent_duplicates(sentence: str) -> str:
 # ------------------------------
 # 글로벌 변수 및 모델/API 설정
 # ------------------------------
-GEMINI_API_KEY = "YOUR_GEMINI_API_KEY"  # 실제 API 키로 변경하세요.
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")  # 열쇠는 코드에 적지 않고 환경 변수에서 읽는다
 GEMINI_API_URL = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={GEMINI_API_KEY}"
 label_map = {
     0: '가슴', 1: '감사합니다', 2: '구토', 3: '귀', 4: '기침',

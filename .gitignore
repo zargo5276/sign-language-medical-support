@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+gemini_env/
+
+# 열쇠
+.env
+.env.*
+
+# 데이터 (사람이 찍힌 영상과 그 영상에서 뽑은 좌표는 올리지 않는다)
+dataset/
+csv_output/
+*.mp4
+*.avi
+*.mov
+
+# 실행하면 생기는 결과
+recognized_words.txt
+roi_config.txt
+info_result.txt
+info_easyocr.txt
+*.log
+
+# 편집기와 운영체제
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
