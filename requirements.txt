@@ -7,3 +7,6 @@ fastapi
 uvicorn
 requests
 easyocr
+flask
+mysql-connector-python
+google-cloud-vision
